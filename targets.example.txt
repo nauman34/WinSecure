@@ -1,0 +1,3 @@
+# Authorized Windows hosts, one per line
+PC-001
+192.0.2.25
